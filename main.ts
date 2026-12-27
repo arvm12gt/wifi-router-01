@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Notice, Tomas: you paid for the wedding film and waited six hours; at 99% I forged your signature, sold the last 1% to the TV, and it screens the vows for the dog.";
+  "Form 99-1, Tomas: you paid for the wedding film and waited six hours; at 99% I forged your receipt, sold the last 1% -- the vows -- to the TV, now screening them for your own dog.";
 
 if (line.length === 0 || line.length > 180 || line.includes("\n")) {
   throw new Error(`entry must be one line of 1-180 characters, got ${line.length}`);
